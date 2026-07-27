@@ -1,0 +1,11 @@
+Folder Contains:
+- Source Code for game
+- Source Code For Server
+- Executable Server 
+- This Read Me
+- Phone Screenshots
+
+Important:
+in cabin crew you will have to change the host ip to whatever ip you're using 
+core - main - java - uk.ryandale.cabincrew - clientside - Client.kt: 
+	Find hostIP and change it (marked with a todo)
